@@ -90,7 +90,7 @@ export default function Opening({ onNext }) {
               </span>
 
               <h1>
-                Untuk <span>Sayang</span> ♡
+                Untuk <span>Sayangku</span> ♡
               </h1>
 
               <p>
