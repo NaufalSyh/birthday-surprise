@@ -3,7 +3,7 @@ import { useState } from "react";
 import { AnimatePresence } from "framer-motion";
 
 import Opening from "./sections/Opening.jsx";
-import BirthdayPage from "./Sections/BirthdayPage.jsx";
+import BirthdayPage from "./sections/BirthdayPage.jsx";
 
 export default function App() {
   const [currentPage, setCurrentPage] = useState(1);

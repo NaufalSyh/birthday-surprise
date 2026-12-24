@@ -9,6 +9,13 @@ import {
   ArrowLeft,
 } from "lucide-react";
 
+import photo1 from "../image/mygirl (8).jpg";
+import photo2 from "../image/mygirl (2).jpeg";
+import photo3 from "../image/mygirl (5).jpeg";
+import photo4 from "../image/mygirl (6).jpeg";
+import photo5 from "../image/mygirl (1).jpeg";
+import photo6 from "../image/mygirl (7).jpeg";
+
 // ==================================
 // DAFTAR FOTO KENANGAN
 // ==================================
@@ -16,37 +23,37 @@ import {
 const photos = [
   {
     id: 1,
-    src: "./image/mygirl (8).jpg",
+    src: photo1,
     caption: "Si paling cantik di dunia",
     sticker: "🎀",
   },
   {
     id: 2,
-    src: "./image/mygirl (2).jpeg",
+    src: photo2,
     caption: "Senyum favoritku",
     sticker: "🌷",
   },
   {
     id: 3,
-    src: "./image/mygirl (5).jpeg",
+    src: photo3,
     caption: "My favorite girl!",
     sticker: "🧸",
   },
   {
     id: 4,
-    src: "./image/mygirl (6).jpeg",
+    src: photo4,
     caption: "Forever my sunshine",
     sticker: "✨",
   },
   {
     id: 5,
-    src: "./image/mygirl (1).jpeg",
+    src: photo5,
     caption: "Pose Paling Sweet",
     sticker: "🥺",
   },
   {
     id: 6,
-    src: "./image/mygirl (7).jpeg",
+    src: photo6,
     caption: "Pose Paling Cute",
     sticker: "🦖",
   },
